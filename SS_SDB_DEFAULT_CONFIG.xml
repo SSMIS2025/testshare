@@ -1,0 +1,915 @@
+<?xml version="1.0" ?>
+<SDBGenerator>
+	<SDBDefaultParameters>
+		<LNBBlock>
+			<LNBInfo>
+				<LnbType>UNIVERSAL_LNB</LnbType>
+				<BandType>Cband</BandType>
+				<LowFreq>5150</LowFreq>
+				<HighFreq>5150</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>0V</LNBPower>
+				<RepeatMode>1</RepeatMode>
+				<F22kHz>AUTO</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE</LnbType>
+				<BandType>ExtCband</BandType>
+				<LowFreq>5750</LowFreq>
+				<HighFreq>5750</HighFreq>
+				<LnbPowerControl>OFF</LnbPowerControl>
+				<LNBPower>12V</LNBPower>
+				<RepeatMode>2</RepeatMode>
+				<F22kHz>ON</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>DUAL</LnbType>
+				<BandType>Universalband</BandType>
+				<LowFreq>97500</LowFreq>
+				<HighFreq>10600</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>None</LNBPower>
+				<RepeatMode>1</RepeatMode>
+				<F22kHz>OFF</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE</LnbType>
+				<BandType>Kuband</BandType>
+				<LowFreq>11300</LowFreq>
+				<HighFreq>11300</HighFreq>
+				<LnbPowerControl>OFF</LnbPowerControl>
+				<LNBPower>12V</LNBPower>
+				<RepeatMode>None</RepeatMode>
+				<F22kHz>ON</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>UNIVERSAL_LNB</LnbType>
+				<BandType>Kuband</BandType>
+				<LowFreq>10742</LowFreq>
+				<HighFreq>10742</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>0V</LNBPower>
+				<RepeatMode>None</RepeatMode>
+				<F22kHz>AUTO</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE</LnbType>
+				<BandType>Kuband</BandType>
+				<LowFreq>10600</LowFreq>
+				<HighFreq>10600</HighFreq>
+				<LnbPowerControl>OFF</LnbPowerControl>
+				<LNBPower>None</LNBPower>
+				<RepeatMode>2</RepeatMode>
+				<F22kHz>ON</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>UNIVERSAL_LNB</LnbType>
+				<BandType>Kuband</BandType>
+				<LowFreq>10700</LowFreq>
+				<HighFreq>10700</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>0V</LNBPower>
+				<RepeatMode>1</RepeatMode>
+				<F22kHz>AUTO</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE</LnbType>
+				<BandType>Kuband</BandType>
+				<LowFreq>10750</LowFreq>
+				<HighFreq>10750</HighFreq>
+				<LnbPowerControl>OFF</LnbPowerControl>
+				<LNBPower>12V</LNBPower>
+				<RepeatMode>2</RepeatMode>
+				<F22kHz>ON</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE</LnbType>
+				<BandType>DMDU/MDU</BandType>
+				<LowFreq>10450</LowFreq>
+				<HighFreq>10000</HighFreq>
+				<LnbPowerControl>OFF</LnbPowerControl>
+				<LNBPower>12V</LNBPower>
+				<RepeatMode>2</RepeatMode>
+				<F22kHz>ON</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE</LnbType>
+				<BandType>MDU2"</BandType>
+				<LowFreq>9925</LowFreq>
+				<HighFreq>9550</HighFreq>
+				<LnbPowerControl>OFF</LnbPowerControl>
+				<LNBPower>12V</LNBPower>
+				<RepeatMode>2</RepeatMode>
+				<F22kHz>ON</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>UNIVERSAL_LNB</LnbType>
+				<BandType>MDU4"</BandType>
+				<LowFreq>13035</LowFreq>
+				<HighFreq>12650</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>0V</LNBPower>
+				<RepeatMode>1</RepeatMode>
+				<F22kHz>AUTO</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE</LnbType>
+				<BandType>MDU5"</BandType>
+				<LowFreq>12584</LowFreq>
+				<HighFreq>12894</HighFreq>
+				<LnbPowerControl>OFF</LnbPowerControl>
+				<LNBPower>12V</LNBPower>
+				<RepeatMode>2</RepeatMode>
+				<F22kHz>ON</F22kHz>
+			</LNBInfo>
+		</LNBBlock>
+
+		<SwitchBlock>
+			<SwitchInput>
+				<type>ToneBurst</type>
+				<NoOfSwitches>2</NoOfSwitches>
+				<Switch>A</Switch>
+				<Switch>B</Switch>
+			</SwitchInput>
+
+			<SwitchInput>
+				<type>DiSEqC1p0</type>
+				<NoOfSwitches>4</NoOfSwitches>
+				<Switch>A</Switch>
+				<Switch>B</Switch>
+				<Switch>C</Switch>
+				<Switch>D</Switch>
+			</SwitchInput>
+
+			<SwitchInput>
+				<type>DiSEqC1p1</type>
+				<NoOfSwitches>16</NoOfSwitches>
+				<Switch>1</Switch>
+				<Switch>2</Switch>
+				<Switch>3</Switch>
+				<Switch>4</Switch>
+			</SwitchInput>
+		</SwitchBlock>
+
+		<MotorBlock>
+				<MotorInput type="DiSEqC1p2" StartPosition="0" EndPosition="49">
+				</MotorInput>
+
+				<MotorInput type="DiSEqC1p3[USALS]">
+					<Longitude>013.0</Longitude>
+					<EastorWest>E</EastorWest>
+					<Latitude>42</Latitude>
+					<NorthorSouth>N</NorthorSouth>
+				</MotorInput>
+		</MotorBlock>
+
+		<UnicableConfigurationBlock>
+			<UnicableInput type="DSCR">
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>1</SlotNo>
+					<IFFrequency>1210</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>A</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>2</SlotNo>
+					<IFFrequency>1420</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>B</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>3</SlotNo>
+					<IFFrequency>1680</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>A</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>4</SlotNo>
+					<IFFrequency>2040</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>B</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>5</SlotNo>
+					<IFFrequency>985</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>6</SlotNo>
+					<IFFrequency>1050</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>7</SlotNo>
+					<IFFrequency>1115</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>8</SlotNo>
+					<IFFrequency>1275</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>9</SlotNo>
+					<IFFrequency>1340</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>10</SlotNo>
+					<IFFrequency>1480</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>11</SlotNo>
+					<IFFrequency>1550</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>12</SlotNo>
+					<IFFrequency>1615</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>13</SlotNo>
+					<IFFrequency>1745</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>14</SlotNo>
+					<IFFrequency>1810</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>15</SlotNo>
+					<IFFrequency>1875</IFFrequency>
+				</DSCRInput>
+
+				<DSCRInput>
+					<Port>None</Port>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>16</SlotNo>
+					<IFFrequency>1940</IFFrequency>
+				</DSCRInput>
+			</UnicableInput>
+			<UnicableInput type="DCSS">
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>1</SlotNo>
+					<IFFrequency>1210</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>2</SlotNo>
+					<IFFrequency>1420</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>3</SlotNo>
+					<IFFrequency>1680</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>4</SlotNo>
+					<IFFrequency>2040</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>5</SlotNo>
+					<IFFrequency>985</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>6</SlotNo>
+					<IFFrequency>1050</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>7</SlotNo>
+					<IFFrequency>1115</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>8</SlotNo>
+					<IFFrequency>1275</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>9</SlotNo>
+					<IFFrequency>1340</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>10</SlotNo>
+					<IFFrequency>1480</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>11</SlotNo>
+					<IFFrequency>1550</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>12</SlotNo>
+					<IFFrequency>1615</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>13</SlotNo>
+					<IFFrequency>1745</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>14</SlotNo>
+					<IFFrequency>1810</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>15</SlotNo>
+					<IFFrequency>1875</IFFrequency>
+				</DCSSInput>
+
+				<DCSSInput>
+					<DSCRStatus>OFF</DSCRStatus>
+					<SlotNo>16</SlotNo>
+					<IFFrequency>1940</IFFrequency>
+				</DCSSInput>
+			</UnicableInput>
+		</UnicableConfigurationBlock>
+		<SatelliteBlock>
+			<SatelliteInfo>
+				<SatelliteInfoName>Astra 2E,2F,2G</SatelliteInfoName>
+				<Position>0</Position>
+				<Angle>19.2</Angle>
+				<EastorWest>E</EastorWest>
+				<FactoryDefault>0</FactoryDefault>
+
+				<LNBInfo>
+					<LnbType>SINGLE</LnbType>
+					<BandType>MDU2"</BandType>
+					<LowFreq>9925</LowFreq>
+					<HighFreq>9550</HighFreq>
+					<LnbPowerControl>OFF</LnbPowerControl>
+					<LNBPower>12V</LNBPower>
+					<RepeatMode>2</RepeatMode>
+					<F22kHz>ON</F22kHz>
+				</LNBInfo>
+				<SWITCH>
+						<SwitchInput type="ToneBurst" Switch="A"></SwitchInput>
+						<SwitchInput type="DiSEqC1p0" Switch="B"></SwitchInput>
+				</SWITCH>
+				<MOTOR>
+					<MotorInput type="DiSEqC1p3[USALS]">
+						<Longitude>013.0</Longitude>
+						<EastorWest>E</EastorWest>
+						<Latitude>42</Latitude>
+						<NorthorSouth>N</NorthorSouth>
+					</MotorInput>
+				</MOTOR>
+				<UnicableConfiguration>
+					<UnicableInput type="DSCR">
+						<Port>None</Port>
+						<DSCRStatus>OFF</DSCRStatus>
+						<SlotNo>1</SlotNo>
+						<IFFrequency>1210</IFFrequency>
+					</UnicableInput>
+				</UnicableConfiguration>
+				<CarrierBlock>
+					<CarrierInput>
+						<CarrierName>Carrier1</CarrierName>
+						<Frequency>10700</Frequency>
+						<Polarization>Horizantal</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>12.9</FEC>
+						<FECMode>DVBS</FECMode>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+							<ServiceInput>
+								<ServiceName>Service1</ServiceName>
+								<ServiceType>TV</ServiceType>
+								<VideoPID>8192</VideoPID>
+								<AudioPID>8192</AudioPID>
+								<PCRPID>8192</PCRPID>
+								<ProgramNumber>1</ProgramNumber>
+								<FavGroup>Group1</FavGroup>
+								<FactoryDefault>0</FactoryDefault>
+								<Preference>0</Preference>
+								<Scramble>0</Scramble>
+							</ServiceInput>
+						</ServiceBlock>
+					</CarrierInput>
+				</CarrierBlock>
+			</SatelliteInfo>
+		</SatelliteBlock>
+	</SDBDefaultParameters>
+
+	<ProjectSpecSDBInfo>
+		<ProjectInfo>
+			<ProjectName>TECNOSAT</ProjectName>
+		</ProjectInfo>
+
+		<LNBBlock>
+			<LNBInfo>
+				<LnbType>UNIVERSAL_LNB</LnbType>
+				<BandType>Universalband</BandType>
+				<LowFreq>9750</LowFreq>
+				<HighFreq>10600</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>None</LNBPower>
+				<RepeatMode>None</RepeatMode>
+				<F22kHz>OFF</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE_LNB</LnbType>
+				<BandType>Cband</BandType>
+				<LowFreq>5150</LowFreq>
+				<HighFreq>5150</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>None</LNBPower>
+				<RepeatMode>None</RepeatMode>
+				<F22kHz>OFF</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE_LNB</LnbType>
+				<BandType>ExtCband</BandType>
+				<LowFreq>5750</LowFreq>
+				<HighFreq>5750</HighFreq>
+				<LnbPowerControl>OFF</LnbPowerControl>
+				<LNBPower>None</LNBPower>
+				<RepeatMode>None</RepeatMode>
+				<F22kHz>OFF</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE_LNB</LnbType>
+				<BandType>Cband</BandType>
+				<LowFreq>9750</LowFreq>
+				<HighFreq>9750</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>None</LNBPower>
+				<RepeatMode>None</RepeatMode>
+				<F22kHz>AUTO</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>UNIVERSAL_LNB</LnbType>
+				<BandType>Cband</BandType>
+				<LowFreq>10600</LowFreq>
+				<HighFreq>10600</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>12V</LNBPower>
+				<RepeatMode>None</RepeatMode>
+				<F22kHz>OFF</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE_LNB</LnbType>
+				<BandType>Cband</BandType>
+				<LowFreq>10700</LowFreq>
+				<HighFreq>10700</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>None</LNBPower>
+				<RepeatMode>None</RepeatMode>
+				<F22kHz>OFF</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>SINGLE_LNB</LnbType>
+				<BandType>Cband</BandType>
+				<LowFreq>10750</LowFreq>
+				<HighFreq>10750</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>12V</LNBPower>
+				<RepeatMode>2</RepeatMode>
+				<F22kHz>OFF</F22kHz>
+			</LNBInfo>
+
+			<LNBInfo>
+				<LnbType>UNIVERSAL_LNB</LnbType>
+				<BandType>ExtCband</BandType>
+				<LowFreq>11300</LowFreq>
+				<HighFreq>11300</HighFreq>
+				<LnbPowerControl>ON</LnbPowerControl>
+				<LNBPower>None</LNBPower>
+				<RepeatMode>2</RepeatMode>
+				<F22kHz>OFF</F22kHz>
+			</LNBInfo>
+		</LNBBlock>
+		<SwitchBlock>
+			<SwitchInput type="Tone Burst" NoOfSwitches="2">
+				<switch> A [1x2]</switch>
+				<switch> B [2x2]</switch>
+				<switch> B [2x2]</switch>
+			</SwitchInput>
+			<SwitchInput type="DiSEqC 1.0 [Committed Switch]" NoOfSwitches="2">
+				<switch> B [2x4]</switch>
+				<switch> B [2x4]</switch>
+			</SwitchInput>
+			<SwitchInput type="DiSEqC 1.1 [UnCommitted Switch]" NoOfSwitches="2">
+				<switch> C [3x16]</switch>
+				<switch> G [7x16]</switch>
+			</SwitchInput>
+		</SwitchBlock>
+		<MotorBlock>
+            <MotorInput type="DiSEqC 1.2">
+            	<Position> 40 </Position>
+            </MotorInput>
+
+            <MotorInput type="DiSEqC 1.3 [USALS]">
+            	<Longitude>32</Longitude>
+            	<EastorWest>E</EastorWest>
+            	<Latitude>42</Latitude>
+            	<NorthorSouth>S</NorthorSouth>
+            </MotorInput>
+		</MotorBlock>
+
+		<UnicableConfigurationBlock>
+			<UnicableInput type="DSCR" port="A" status="OFF">
+				<DSCR_InputInfo>
+	                <Slot_No>7</Slot_No>
+	                <IF_Frequency>76</IF_Frequency>
+	            </DSCR_InputInfo>
+	            <DSCR_InputInfo>
+	                <Slot_No>9</Slot_No>
+	                <IF_Frequency>769</IF_Frequency>
+	            </DSCR_InputInfo>
+			</UnicableInput>
+			<UnicableInput type="DCSS" status="OFF">
+				<DCSS_InputInfo>
+					<Slot_No>6</Slot_No>
+					<IF_Frequency>346</IF_Frequency>
+				</DCSS_InputInfo>
+			</UnicableInput>
+        </UnicableConfigurationBlock>
+		<SatelliteBlock>
+			<SatelliteInfo>
+				<SatelliteInfoName>Astra 2E,2F,2G[28.2E]</SatelliteInfoName>
+				<Position>0</Position>
+				<Angle>028.2</Angle>
+				<EastorWest>E</EastorWest>
+				<FactoryDefault>0</FactoryDefault>
+
+				<LNBInfo>
+					<LnbType>UNIVERSAL_LNB</LnbType>
+					<BandType>Universalband</BandType>
+					<LowFreq>9750</LowFreq>
+					<HighFreq>10600</HighFreq>
+					<LnbPowerControl>ON</LnbPowerControl>
+					<LNBPower>None</LNBPower>
+					<RepeatMode>None</RepeatMode>
+					<F22kHz>OFF</F22kHz>
+				</LNBInfo>
+				<SWITCH>
+                    <SwitchInput type="Tone Burst" Switch="B [2x2]"></SwitchInput>
+                </SWITCH>
+				<MOTOR>
+                    <MotorInput type= "DiSEqC 1.2">
+		                <Longitude> 324</Longitude>
+		                <EastorWest>W</EastorWest>
+		                <Latitude>none</Latitude>
+		                <NorthorSouth>S</NorthorSouth>
+		            </MotorInput>
+                </MOTOR>
+				<CarrierBlock>
+					<CarrierInput>
+						<CarrierName>10700H_22000</CarrierName>
+						<Frequency>10700</Frequency>
+						<Polarization>Horizantal</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+							<ServiceInput>
+								<ServiceName>Service1</ServiceName>
+								<ServiceType>TV</ServiceType>
+								<VideoPID>8192</VideoPID>
+								<AudioPID>8192</AudioPID>
+								<PCRPID>8192</PCRPID>
+								<ProgramNumber>1</ProgramNumber>
+								<FavGroup>Group1</FavGroup>
+								<FactoryDefault>0</FactoryDefault>
+								<Preference>0</Preference>
+								<Scramble>0</Scramble>
+							</ServiceInput>
+							<ServiceInput>
+								<ServiceName>Service2</ServiceName>
+								<ServiceType>TV</ServiceType>
+								<VideoPID>8192</VideoPID>
+								<AudioPID>8192</AudioPID>
+								<PCRPID>8192</PCRPID>
+								<ProgramNumber>1</ProgramNumber>
+								<FavGroup>Group1</FavGroup>
+								<FactoryDefault>0</FactoryDefault>
+								<Preference>0</Preference>
+								<Scramble>0</Scramble>
+							</ServiceInput>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10738V_22000</CarrierName>
+						<Frequency>10738</Frequency>
+						<Polarization>Vertical</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10762V_22000</CarrierName>
+						<Frequency>10762</Frequency>
+						<Polarization>Vertical</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10779H_22000</CarrierName>
+						<Frequency>10779</Frequency>
+						<Polarization>Horizantal</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10793V_22000</CarrierName>
+						<Frequency>10793</Frequency>
+						<Polarization>Vertical</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10802V_22000</CarrierName>
+						<Frequency>10802</Frequency>
+						<Polarization>Vertical</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10817V_22000</CarrierName>
+						<Frequency>10817</Frequency>
+						<Polarization>Vertical</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10847V_23000</CarrierName>
+						<Frequency>10847</Frequency>
+						<Polarization>Vertical</Polarization>
+						<SymbolRate>23000</SymbolRate>
+						<FEC>2/3</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10891H_22000</CarrierName>
+						<Frequency>10891</Frequency>
+						<Polarization>Horizantal</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10906V_22000</CarrierName>
+						<Frequency>10906</Frequency>
+						<Polarization>Vertical</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10922H_22000</CarrierName>
+						<Frequency>10922</Frequency>
+						<Polarization>Horizantal</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>10942H_22000</CarrierName>
+						<Frequency>10942</Frequency>
+						<Polarization>Horizantal</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>11056H_23000</CarrierName>
+						<Frequency>11056</Frequency>
+						<Polarization>Horizantal</Polarization>
+						<SymbolRate>23000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>11126V_22000</CarrierName>
+						<Frequency>11126</Frequency>
+						<Polarization>Vertical</Polarization>
+						<SymbolRate>22000</SymbolRate>
+						<FEC>5/6</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+					<CarrierInput>
+						<CarrierName>11426H_27500</CarrierName>
+						<Frequency>11426</Frequency>
+						<Polarization>Horizantal</Polarization>
+						<SymbolRate>27500</SymbolRate>
+						<FEC>2/3</FEC>
+						<FECMode>DVBS</FECMode>
+						<ModulationType>QPSK</ModulationType>
+						<TSid>0</TSid>
+						<NWid>0</NWid>
+						<ONid>0</ONid>
+						<FactoryDefault>0</FactoryDefault>
+						<ServiceBlock>
+						</ServiceBlock>
+					</CarrierInput>
+				</CarrierBlock>
+			</SatelliteInfo>
+		</SatelliteBlock>
+		<UserSettingsConfigurationBlock>
+			<UserSettingsInfo>
+				<OutputFormat>4:3</OutputFormat>
+				<DisplayMode>RGB</DisplayMode>
+				<TVFormat>Auto</TVFormat>
+				<DisplayOSDMode>OFF</DisplayOSDMode>
+				<Password>XXX</Password>
+				<OSDLanguage>Languages list</OSDLanguage>
+				<FirstAudioLanguage>Languages list</FirstAudioLanguage>
+				<SubtitleDefLanguage>Languages list</SubtitleDefLanguage>
+				<Volume>10</Volume>
+				<ThemesLevel>0</ThemesLevel>
+				<TransparencyLevel>20</TransparencyLevel>
+				<SubtitleStatus>OFF</SubtitleStatus>
+				<TeletextStatus>OFF</TeletextStatus>
+			</UserSettingsInfo>
+		</UserSettingsConfigurationBlock>
+	</ProjectSpecSDBInfo>
+
+	<UserSettingsConfigurationBlock>
+		<UserSettingsInfo>
+			<OutputFormat>4:3</OutputFormat>
+			<DisplayMode>RGB</DisplayMode>
+			<TVFormat>Auto</TVFormat>
+			<DisplayOSDMode>OFF</DisplayOSDMode>
+			<Password>XXX</Password>
+			<OSDLanguage>Languages list</OSDLanguage>
+			<FirstAudioLanguage>Languages list</FirstAudioLanguage>
+			<SubtitleDefLanguage>Languages list</SubtitleDefLanguage>
+			<Volume>10</Volume>
+			<ThemesLevel>0</ThemesLevel>
+			<TransparencyLevel>20</TransparencyLevel>
+			<SubtitleStatus>OFF</SubtitleStatus>
+			<TeletextStatus>OFF</TeletextStatus>
+		</UserSettingsInfo>
+	</UserSettingsConfigurationBlock>
+
+</SDBGenerator>
